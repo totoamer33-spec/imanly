@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://imanly.vercel.app/sitemap.xml
